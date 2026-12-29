@@ -185,3 +185,9 @@ form fieldset { display: contents; }
   .js #bouton-menu { margin-left: auto; }
   .js header nav { order: 1; }
 }
+/* Effet au survol et au clavier des boutons ; aucun mouvement si l'utilisateur le demande. */
+.bouton { transition: background-color .2s, color .2s, transform .2s, box-shadow .2s; }
+.bouton:is(:hover, :focus-visible):not(:disabled) { background: var(--titre); color: #fff; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(18,56,43,.25); }
+.hero .bouton ~ .bouton:is(:hover, :focus-visible) { background: var(--bandeau-hero); color: var(--titre); }
+.appel .bouton.don:is(:hover, :focus-visible) { background: var(--fond); color: var(--titre); }
+@media (prefers-reduced-motion: reduce) { .bouton { transition: none; } .bouton:is(:hover, :focus-visible):not(:disabled) { transform: none; } }
