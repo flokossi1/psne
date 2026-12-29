@@ -8,7 +8,6 @@ body { background: #fff; }
 .barre { background: var(--sombre); color: #fff; font-size: .8125rem; }
 .barre div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; max-width: 68rem; margin: 0 auto; padding: .35rem 1rem; }
 .barre p { margin: 0; }
-.barre a { color: #fff; font-weight: 700; text-decoration: none; margin-left: 1rem; }
 .bouton, .appel .bouton { border-radius: 2rem; }
 .bouton.don, .hero .bouton.don { background: var(--don); color: #fff; }
 .bouton.don:is(:hover, :focus-visible):not(:disabled) { background: #9A3412; color: #fff; }
@@ -96,7 +95,6 @@ body { background: #fff; }
 
 /* Visite et horaires */
 .visite { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem; margin-top: 3.5rem; align-items: center; }
-.grand-tel { font-size: 1.5rem; font-weight: 700; }
 .horaires { background: var(--sombre); color: #fff; border-radius: 1rem; padding: .5rem 1.5rem 1rem; }
 .horaires h3 { color: #fff; }
 .horaires dl { margin: 0; }
