@@ -191,3 +191,5 @@ form fieldset { display: contents; }
 .hero .bouton ~ .bouton:is(:hover, :focus-visible) { background: var(--bandeau-hero); color: var(--titre); }
 .appel .bouton.don:is(:hover, :focus-visible) { background: var(--fond); color: var(--titre); }
 @media (prefers-reduced-motion: reduce) { .bouton { transition: none; } .bouton:is(:hover, :focus-visible):not(:disabled) { transform: none; } }
+/* Texte réservé aux lecteurs d'écran (à la place des signes + et ≈). */
+.lu { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
