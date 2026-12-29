@@ -33,7 +33,7 @@ main { padding-bottom: 0; }
 .rond img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
 .rond.blanc img { object-fit: contain; background: #fff; padding: 1.5rem; }
 .soutien { text-align: center; border-radius: 50% 50% 0 0 / 3.5rem 3.5rem 0 0; margin-top: 3.5rem; }
-#accueil .soutien h2 { text-align: center; font-size: clamp(1.6rem, 4vw, 2.4rem); }
+.soutien h2 { margin-top: 0; font-size: clamp(1.6rem, 4vw, 2.4rem); }
 
 /* Chiffres */
 .chiffres.reperes { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0; margin: 2.5rem 0; padding-bottom: 2rem; border-bottom: 1px solid #d5e6dc; }
@@ -46,7 +46,7 @@ main { padding-bottom: 0; }
 .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0 3rem; align-items: end; margin-block: 1.5rem; }
 .duo.bande { margin-block: 3.5rem; align-items: center; }
 #accueil h2, #qui h2, #aider h2 { text-align: left; color: var(--sombre); margin-top: 0; }
-#accueil .sombre h2 { color: #fff; text-align: center; }
+#accueil .sombre h2, .soutien h2 { color: #fff; text-align: center; }
 #accueil .citation h2 { font-size: clamp(1.5rem, 3.5vw, 2.2rem); }
 .colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem 2rem; }
 .colonnes.deux { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); margin-bottom: 3rem; }
@@ -97,6 +97,8 @@ main { padding-bottom: 0; }
 footer { background: var(--sombre); color: #fff; }
 footer a { color: #fff; }
 .pied-bas { border-top-color: rgba(255,255,255,.25); }
+.pied-marque { display: flex; align-items: center; gap: .6rem; }
+.pied-marque img { flex: none; padding: 3px; border-radius: 50%; background: #fff; object-fit: contain; }
 
 @media (max-width: 48rem) {
   .mosaique, .journal { grid-template-columns: 1fr; }
