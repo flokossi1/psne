@@ -6,10 +6,16 @@
   <meta name="robots" content="noindex">
   <title>Pôle Social Nouvel Espoir — maquette</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="essai.css">
 </head>
 <body>
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <p class="bandeau">Maquette de travail : textes et images à valider, aucune donnée n'est envoyée.</p>
+
+<div class="barre"><div>
+  <p data-adresse></p>
+  <p class="barre-droite"><span>Horaires à compléter</span> <a href="tel:+33130943410">01 30 94 34 10</a></p>
+</div></div>
 
 <header>
   <a class="marque" href="#accueil"><img src="images/logo.png?v=3" alt="Pôle Social Nouvel Espoir — Tant qu’il y a de la vie… (accueil)" width="658" height="140"></a>
@@ -25,7 +31,6 @@
         <a href="#mission">Pôle Mission</a>
       </div>
     </div>
-    <a href="#aider">Nous aider</a>
     <div class="avec-sous-menu sous-menu-actualites">
       <a href="#actualites">Actualités</a>
       <div class="sous-menu">
@@ -36,65 +41,89 @@
     </div>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="bouton don don-entete" href="#aider">Faire un don</a>
+  <a class="bouton don don-entete" href="#aider"><span aria-hidden="true">♡ </span>Faire un don</a>
 </header>
 
 <main id="contenu" tabindex="-1">
 
   <section class="page" id="accueil" aria-labelledby="t-accueil">
-    <div class="hero">
-      <div class="hero-titre">
-        <span class="illustration" aria-hidden="true"></span>
-        <h1 id="t-accueil">Un acte généreux pour un<br> Nouvel Espoir à <span class="insecable">Mantes-la-Jolie</span></h1>
+    <div class="bande sombre ouverture">
+      <div>
+        <h1 id="t-accueil">Un acte généreux pour un Nouvel Espoir à <span class="insecable">Mantes-la-Jolie</span></h1>
+        <p>Depuis plus de 30 ans, nous aidons concrètement les familles et les personnes en précarité, dans un message d'espérance.</p>
+        <p class="actions"><a class="bouton don" href="#aider">Faire un don</a> <a class="bouton contour" href="#activites">Voir nos actions</a></p>
+        <p class="petit">Vous avez du temps à offrir ? <a href="#contact">Devenez bénévole</a></p>
       </div>
-      <p>Depuis plus de 30 ans, nous aidons concrètement les familles et les personnes en précarité, dans un message d'espérance.</p>
-      <p class="actions">
-        <a class="bouton don" href="#aider">Faire un don</a>
-        <a class="bouton action" href="#activites">Voir nos actions</a>
-        <a class="bouton action" href="#contact">Devenir bénévole</a>
-      </p>
+      <div class="rond"><img src="images/actualites/gouter-de-noel.jpg" alt="Des mains d'enfant se servent dans des assiettes de bonbons."></div>
     </div>
-    <h2>Nos activités</h2>
-    <div class="cartes">
-      <article><h3><a href="#epicerie">Épicerie solidaire</a></h3><p>Un projet en préparation : choisir ses produits à petit prix, dans la dignité.</p></article>
-      <article><h3><a href="#maraude">Maraude</a></h3><p>Aller à la rencontre des personnes à la rue : repas, vêtements, écoute.</p></article>
-      <article><h3><a href="#mission">Pôle Mission</a></h3><p>Porté par le PSNE, en partenariat avec EMY.</p></article>
-    </div>
-    <!-- Équipe : retirer « hidden » quand les noms et les photos autorisées sont là. -->
-    <div hidden>
-      <h2>Les personnes derrière nos actions</h2>
-      <div class="cartes equipe">
-        <article><p class="photo">Photo</p><h3>Nom</h3><p>Rôle, et une phrase sur son action.</p></article>
-        <article><p class="photo">Photo</p><h3>Nom</h3><p>Rôle, et une phrase sur son action.</p></article>
-        <article><p class="photo">Photo</p><h3>Nom</h3><p>Rôle, et une phrase sur son action.</p></article>
-      </div>
-    </div>
-    <h2>Quelques repères</h2>
-    <dl class="chiffres">
-      <div><dt>Année de création</dt><dd>1991</dd></div>
-      <div><dt>Bénévoles actifs</dt><dd>environ 30</dd></div>
-      <div><dt>Familles inscrites par an à l'ancien comptoir alimentaire</dt><dd>environ 200</dd></div>
+    <dl class="chiffres reperes apparait">
+      <div><dt>ans d'action auprès des plus fragiles</dt><dd><span aria-hidden="true">+</span><span class="lu">plus de </span>30</dd></div>
+      <div><dt>bénévoles actifs</dt><dd><span aria-hidden="true">≈</span><span class="lu">environ </span>30</dd></div>
+      <div><dt>familles inscrites par an à l'ancien comptoir alimentaire</dt><dd><span aria-hidden="true">≈</span><span class="lu">environ </span>200</dd></div>
+      <div><dt>colis alimentaires distribués en 2018</dt><dd>5 201</dd></div>
     </dl>
-    <!-- Actualités récentes : affichées par WordPress dès qu'un article est publié. -->
-    <div class="recentes">
-      <h2>Actualités récentes</h2>
-      <div class="cartes">
-        <article><img src="images/actualites/cartes-de-noel.jpg" alt="Une personne écrit une carte de Noël à côté d&#x27;enveloppes vertes."><h3><a href="#actu-cartes-de-noel">Des cartes de Noël écrites avec le cœur</a></h3><p>Des petites mains et de grands cœurs ont préparé de jolies cartes de Noël.</p></article>
-        <article><img src="images/actualites/gouter-de-noel.jpg" alt="Des mains d&#x27;enfant se servent dans deux assiettes de guimauves et de bonbons."><h3><a href="#actu-gouter-de-noel">Un goûter de Noël après les cours de français</a></h3><p>Le 19 décembre, les apprenantes du cours de français et leurs enfants ont partagé un goûter de Noël.</p></article>
-        <article><img src="images/actualites/mission-medicale-bangladesh.jpg" alt="Appareil d&#x27;analyses et matériel de laboratoire du centre de santé."><h3><a href="#actu-mission-medicale-bangladesh">Bangladesh : plus de 300 patients équipés de lunettes</a></h3><p>À Faridpur, une mission médicale et humanitaire s'est tenue au centre de santé Hope &amp; Glory.</p></article>
+    <div class="duo apparait">
+      <h2>Nos activités</h2>
+      <p>Trois façons complémentaires d'accompagner les personnes en difficulté à Mantes-la-Jolie et dans les environs.</p>
+    </div>
+    <div class="mosaique apparait">
+      <article class="grande"><h3><a href="#maraude">La maraude</a></h3><p>Aller à la rencontre des personnes à la rue : un repas, des vêtements, et surtout le temps de les écouter.</p><p class="suite" aria-hidden="true">Découvrir la maraude →</p></article>
+      <article><p class="etiquette">En préparation</p><h3><a href="#epicerie">L'épicerie solidaire</a></h3><p>Choisir librement ses produits, à petit prix, dans la dignité.</p><p class="suite" aria-hidden="true">Découvrir le projet →</p></article>
+      <article class="sable"><h3><a href="#mission">Le Pôle Mission</a></h3><p>Porté par le PSNE, en partenariat avec EMY.</p><p class="suite" aria-hidden="true">En savoir plus →</p></article>
+    </div>
+    <div class="bande pale duo citation">
+      <h2>« Insuffler un nouvel espoir » : tout ce que nous faisons tient dans ces mots.</h2>
+      <div><p>Nous allons à la rencontre des plus pauvres. Nous prenons le temps d'écouter, de soutenir et d'encourager, dans le respect de la dignité de chaque personne et de l'éthique chrétienne.</p><p><a href="#qui">Découvrir notre histoire →</a></p></div>
+    </div>
+    <div class="titre-lien apparait"><h2>Actualités récentes</h2><a href="#actualites">Toutes les actualités →</a></div>
+    <div class="journal apparait">
+      <article><img src="images/actualites/mission-medicale-bangladesh.jpg" alt=""><div><p class="date"><time datetime="2026-11-22">22 novembre 2026</time></p><h3><a href="#actu-mission-medicale-bangladesh">Bangladesh : plus de 300 patients équipés de lunettes</a></h3><p>À Faridpur, une mission médicale et humanitaire s'est tenue au centre de santé Hope &amp; Glory.</p></div></article>
+      <article><img src="images/actualites/gouter-de-noel.jpg" alt=""><div><p class="date"><time datetime="2026-12-23">23 décembre 2026</time></p><h3><a href="#actu-gouter-de-noel">Un goûter de Noël après les cours de français</a></h3><p>Le 19 décembre, les apprenantes du cours de français et leurs enfants ont partagé un goûter de Noël.</p></div></article>
+      <article><img src="images/actualites/cartes-de-noel.jpg" alt=""><div><p class="date"><time datetime="2026-12-23">23 décembre 2026</time></p><h3><a href="#actu-cartes-de-noel">Des cartes de Noël écrites avec le cœur</a></h3><p>Des petites mains et de grands cœurs ont préparé de jolies cartes de Noël.</p></div></article>
+    </div>
+    <div class="visite apparait">
+      <div>
+        <h2>Nous rendre visite, nous appeler</h2>
+        <p>Une question, un besoin, une envie d'aider ? Parlons-en.</p>
+        <p class="grand-tel"><a href="tel:+33130943410">01 30 94 34 10</a></p>
+        <p data-adresse></p>
+        <p data-plan><a href="#" target="_blank" rel="noopener">Voir le plan d'accès (nouvel onglet)</a></p>
+      </div>
+      <div class="horaires">
+        <h3>Horaires d'ouverture</h3>
+        <dl>
+        <div><dt>Lundi</dt><dd>À compléter</dd></div>
+        <div><dt>Mardi</dt><dd>À compléter</dd></div>
+        <div><dt>Mercredi</dt><dd>À compléter</dd></div>
+        <div><dt>Jeudi</dt><dd>À compléter</dd></div>
+        <div><dt>Vendredi</dt><dd>À compléter</dd></div>
+        <div><dt>Samedi</dt><dd>À compléter</dd></div>
+        <div><dt>Dimanche</dt><dd>À compléter</dd></div>
+        </dl>
       </div>
     </div>
-    <div class="appel">
+    <div class="bande sombre soutien">
       <h2>Votre soutien nous permet de continuer</h2>
+      <p>Chaque don, même petit, fait des ondes bien plus loin qu'on ne le croit.</p>
       <p><a class="bouton don" href="#aider">Faire un don</a></p>
     </div>
   </section>
 
   <section class="page" id="qui" aria-labelledby="t-qui">
-    <h1 id="t-qui">Qui sommes-nous ?</h1>
-    <h2>Une histoire qui grandit</h2>
-    <p>Depuis 1991, l'association a connu bien des évolutions, toujours animée par le même désir : venir en aide aux familles et aux personnes dans le besoin.</p>
-    <ol class="frise">
+    <div class="bande sombre titre">
+      <h1 id="t-qui">Qui sommes-nous ?</h1>
+      <p>Une association de Mantes-la-Jolie, animée depuis 1991 par le même désir : venir en aide aux familles et aux personnes dans le besoin.</p>
+    </div>
+    <dl class="chiffres reperes">
+      <div><dt>ans d'action</dt><dd><span aria-hidden="true">+</span><span class="lu">plus de </span>30</dd></div>
+      <div><dt>bénévoles actifs</dt><dd><span aria-hidden="true">≈</span><span class="lu">environ </span>30</dd></div>
+      <div><dt>familles inscrites par an à l'ancien comptoir alimentaire</dt><dd><span aria-hidden="true">≈</span><span class="lu">environ </span>200</dd></div>
+    </dl>
+    <div class="duo apparait">
+      <h2>Une histoire qui grandit</h2>
+      <p>Pendant près de 25 ans, notre comptoir alimentaire a distribué des colis aux familles de Mantes-la-Jolie et des environs, adressées par les services sociaux.</p>
+    </div>
+    <div class="apparait"><ol class="frise">
       <li><p class="an">1991</p><h3>La graine</h3><p>L'association est créée sous le nom de Phoebé.</p></li>
       <li><p class="an">2001</p><h3>Le comptoir alimentaire ouvre</h3><p>Des colis pour les familles de Mantes-la-Jolie et des environs, adressées par les services sociaux.</p></li>
       <li><p class="an">2008</p><h3><span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>3 000 colis dans l'année</h3><p>Des colis remis aux familles de Mantes-la-Jolie et des environs.</p></li>
@@ -102,25 +131,19 @@
       <li><p class="an"><span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>2021</p><h3>Les maraudes commencent</h3><p>L'équipe va à la rencontre des personnes démunies et sans domicile fixe, directement dans la rue.</p></li>
       <li><p class="an">2025</p><h3>Le comptoir passe le relais</h3><p>Il ferme en décembre, après des années de distribution hebdomadaire et <span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>200 familles inscrites par an.</p></li>
       <li class="demain"><p class="an">Demain</p><h3>L'épicerie solidaire</h3><p>Notre prochain grand chantier. Nous souhaitons aussi poursuivre les partenariats avec les services sociaux du Mantois, qui nous connaissent et nous reconnaissent. <a href="#epicerie">Découvrir le projet</a></p></li>
-    </ol>
-    <h2>Notre mission</h2>
-    <p>Venir en aide concrètement aux familles et aux personnes aux prises avec la pauvreté, dans un message d'espérance et dans le respect de l'éthique chrétienne. Nous sommes déterminés à aller à la rencontre des plus pauvres, à prendre le temps d'écouter, de soutenir et d'encourager, avec cette volonté d'insuffler un nouvel espoir.</p>
-    <div class="cartes">
-      <article><h3>Aimer</h3><p>Réconforter les familles et partager avec elles des moments, comme à Noël.</p></article>
-      <article><h3>Aider</h3><p>Apporter une aide concrète, en nourriture et en vêtements pour tous les âges.</p></article>
-      <article><h3>Accompagner</h3><p>Aller à la rencontre des plus pauvres, notamment lors des maraudes, et prendre le temps d'écouter, de soutenir et d'encourager.</p></article>
+    </ol></div>
+    <div class="bande pale">
+      <div class="duo"><h2>Notre mission</h2><p>Venir en aide concrètement aux familles et aux personnes aux prises avec la pauvreté, dans un message d'espérance et dans le respect de l'éthique chrétienne.</p></div>
+      <div class="colonnes piliers apparait">
+        <div><h3>Aimer</h3><p>Réconforter les familles et partager avec elles des moments, comme à Noël.</p></div>
+        <div><h3>Aider</h3><p>Apporter une aide concrète, en nourriture et en vêtements pour tous les âges.</p></div>
+        <div><h3>Accompagner</h3><p>Aller à la rencontre des plus pauvres, notamment lors des maraudes, et prendre le temps d'écouter, de soutenir et d'encourager.</p></div>
+      </div>
     </div>
-    <h2>Nos valeurs</h2>
-    <ul><li>Respect de la dignité de chaque personne</li><li>Éthique et respect</li><li>Solidarité, écoute et accompagnement</li><li>Espérance et soutien</li></ul>
-    <h2>Chiffres clés</h2>
-    <dl class="chiffres">
-      <div><dt>Années d'action</dt><dd><span aria-hidden="true">+&nbsp;</span><span class="lu">plus de </span>30</dd></div>
-      <div><dt>Bénévoles actifs</dt><dd><span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>30</dd></div>
-      <div><dt>Familles inscrites par an à l'ancien comptoir alimentaire</dt><dd><span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>200</dd></div>
-    </dl>
-    <h2>Équipe et bénévoles</h2>
-    <p><span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>30 bénévoles actifs font vivre l'association.</p>
-    <p class="a-completer">Présentation et photos de l'équipe, avec autorisations de droit à l'image.</p>
+    <div class="colonnes deux apparait">
+      <div><h2>Nos valeurs</h2><ul class="feuilles"><li>Respect de la dignité de chaque personne</li><li>Éthique et respect</li><li>Solidarité, écoute et accompagnement</li><li>Espérance et soutien</li></ul></div>
+      <div><h2>Équipe et bénévoles</h2><p><span aria-hidden="true">≈&nbsp;</span><span class="lu">environ </span>30 bénévoles actifs font vivre l'association tout au long de l'année.</p><p class="a-completer">Portraits de l'équipe, avec autorisations de droit à l'image.</p><p><a class="bouton" href="#contact">Rejoindre l'équipe</a></p></div>
+    </div>
   </section>
 
   <section class="page" id="activites" aria-labelledby="t-activites">
@@ -169,23 +192,25 @@
   </section>
 
   <section class="page" id="aider" aria-labelledby="t-aider">
-    <h1 id="t-aider">Comment nous aider ?</h1>
-    <h2>Faire un don</h2>
-    <div class="helloasso">
-      <h3>En ligne avec HelloAsso</h3>
-      <p>Donnez par carte bancaire, en toute sécurité.</p>
-      <p data-helloasso><a class="bouton don" href="https://www.helloasso.com/associations/nouvel-espoir-mantes/formulaires/1" target="_blank" rel="noopener">Faire un don avec HelloAsso (nouvel onglet)</a></p>
+    <div class="bande sombre ouverture don-titre">
+      <div>
+        <h1 id="t-aider">Faire un don</h1>
+        <p>Vous soutenez des actions concrètes, près de chez vous : les maraudes, la préparation de l'épicerie solidaire, l'accompagnement des familles.</p>
+        <p data-helloasso><a class="bouton don" href="https://www.helloasso.com/associations/nouvel-espoir-mantes/formulaires/1" target="_blank" rel="noopener">Donner en ligne avec HelloAsso (nouvel onglet)</a></p>
+        <p class="petit">Par carte bancaire, en toute sécurité.</p>
+      </div>
+      <div class="rond blanc"><img src="illustration-don.png" alt=""></div>
     </div>
-    <div class="cartes">
-      <article><h3>Par virement ou chèque</h3><p class="a-completer">Coordonnées et ordre du chèque à fournir.</p></article>
-      <article><h3>Avec un QR code</h3><p class="a-completer">QR code à générer à partir du lien de don.</p></article>
+    <h2>D'autres façons de donner</h2>
+    <div class="colonnes filets apparait">
+      <div><h3>Par virement ou chèque</h3><p class="a-completer">Coordonnées bancaires et ordre du chèque à fournir.</p></div>
+      <div><h3>Avec un QR code</h3><p class="a-completer">À générer à partir du lien de don.</p></div>
+      <div><h3>En nature</h3><p>Denrées alimentaires, vêtements, matériel : <a href="#contact">écrivez-nous</a> avant de déposer.</p></div>
     </div>
-    <h2>Donner en nature</h2>
-    <p>Denrées alimentaires, vêtements, matériel : <a href="#contact">écrivez-nous</a> avant de déposer.</p>
-    <h2>Devenir bénévole</h2>
-    <p>Bénévolat, stage ou alternance : <a href="#contact">écrivez-nous avec le formulaire</a> en choisissant l'objet.</p>
-    <h2>Partenariats et mécénat</h2>
-    <p class="a-completer">Encart des partenaires et mécènes.</p>
+    <div class="bande pale colonnes deux fin">
+      <div><h2>Donner de son temps</h2><p>Bénévolat, stage ou alternance : il y a une place pour vous dans l'équipe.</p><p><a class="bouton" href="#contact">Devenir bénévole</a></p></div>
+      <div><h2>Partenariats et mécénat</h2><p>Entreprise, commerce, association du Mantois : <a href="#contact">parlons-en</a>.</p><p class="a-completer">Logos des partenaires et mécènes.</p></div>
+    </div>
   </section>
 
   <section class="page" id="actualites" aria-labelledby="t-actualites">
@@ -328,7 +353,7 @@
     </div>
     <nav aria-label="Menu de bas de page">
       <a href="#accueil">Accueil</a><a href="#qui">Qui sommes-nous</a><a href="#activites">Nos activités</a>
-      <a href="#aider">Nous aider</a><a href="#actualites">Actualités</a><a href="#contact">Contact</a>
+      <a href="#actualites">Actualités</a><a href="#contact">Contact</a><a href="#aider">Faire un don</a>
       <a href="#mentions">Mentions légales</a><a href="#confidentialite">Confidentialité</a>
     </nav>
     <div>
@@ -342,5 +367,6 @@
   <p class="pied-bas">© 2026 Pôle Social Nouvel Espoir · <a href="#contenu" id="haut">Haut de page</a></p>
 </footer>
 <script src="app.js"></script>
+<script src="essai.js"></script>
 </body>
 </html>
