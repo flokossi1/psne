@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Pôle Social Nouvel Espoir — maquette</title>
-  <link rel="stylesheet" href="styles.css?v=5">
-  <link rel="stylesheet" href="essai.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="essai.css?v=6">
 </head>
 <body>
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -92,7 +92,7 @@
         <p>Une question, un besoin, une envie d'aider ? Parlons-en.</p>
         <p class="grand-tel"><a href="tel:+33130943410">01 30 94 34 10</a></p>
         <p data-adresse></p>
-        <p data-plan><a href="#" target="_blank" rel="noopener">Voir le plan d'accès (nouvel onglet)</a></p>
+        <p data-plan><a href="#" target="_blank" rel="noopener">Voir le plan d'accès<span class="lu"> (nouvelle fenêtre)</span></a></p>
       </div>
       <div class="horaires">
         <h3>Horaires d'ouverture</h3>
@@ -209,7 +209,7 @@
       <div>
         <h1 id="t-aider">Faire un don</h1>
         <p>Vous soutenez des actions concrètes, près de chez vous : les maraudes, la préparation de l'épicerie solidaire, l'accompagnement des familles.</p>
-        <p data-helloasso><a class="bouton don" href="https://www.helloasso.com/associations/nouvel-espoir-mantes/formulaires/1" target="_blank" rel="noopener">Donner en ligne avec HelloAsso (nouvel onglet)</a></p>
+        <p data-helloasso><a class="bouton don" href="https://www.helloasso.com/associations/nouvel-espoir-mantes/formulaires/1" target="_blank" rel="noopener">Donner en ligne avec HelloAsso<span class="lu"> (nouvelle fenêtre)</span></a></p>
         <p class="petit">Par carte bancaire, en toute sécurité.</p>
       </div>
       <div class="rond blanc"><img src="illustration-don.png" alt=""></div>
@@ -240,7 +240,7 @@
       <h2>Sur Facebook</h2>
       <p>En affichant le fil, vous chargez un contenu de Facebook (Meta), qui peut déposer des cookies.</p>
       <p><button type="button" data-facebook>Afficher le fil Facebook</button></p>
-      <p><a href="https://www.facebook.com/profile.php?id=100070371966704" target="_blank" rel="noopener">Voir notre page Facebook (nouvel onglet)</a></p>
+      <p><a href="https://www.facebook.com/profile.php?id=100070371966704" target="_blank" rel="noopener">Voir notre page Facebook<span class="lu"> (nouvelle fenêtre)</span></a></p>
     </div>
   </section>
 
@@ -338,7 +338,7 @@
     </form>
     <h2>Nos coordonnées</h2>
     <p data-adresse></p>
-    <p data-plan><a href="#" target="_blank" rel="noopener">Plan d'accès sur Google Maps (nouvel onglet)</a></p>
+    <p data-plan><a href="#" target="_blank" rel="noopener">Plan d'accès sur Google Maps<span class="lu"> (nouvelle fenêtre)</span></a></p>
     <p class="a-completer">Adresse e-mail à fournir.</p>
     <h2>Horaires d'ouverture</h2>
     <p class="a-completer">À fournir.</p>
@@ -364,6 +364,13 @@
     <p class="a-completer">À rédiger : données collectées, finalités, durée de conservation, droits des personnes.</p>
   </section>
 
+  <section class="page" id="cookies" aria-labelledby="t-cookies">
+    <div class="bande sombre titre">
+      <h1 id="t-cookies">Cookies</h1>
+    </div>
+    <p>Ce site ne dépose lui-même aucun cookie. Le fil Facebook (Meta), qui peut en déposer, n'est chargé que si vous cliquez sur « Afficher le fil Facebook » dans la page Actualités.</p>
+  </section>
+
 </main>
 
 <footer>
@@ -381,19 +388,30 @@
     <nav aria-label="Menu de bas de page">
       <a href="#accueil">Accueil</a><a href="#qui">Qui sommes-nous</a><a href="#activites">Nos activités</a>
       <a href="#actualites">Actualités</a><a href="#contact">Contact</a><a href="#aider">Faire un don</a>
-      <a href="#mentions">Mentions légales</a><a href="#confidentialite">Confidentialité</a>
     </nav>
     <div>
       <p class="pied-titre">Nous trouver</p>
       <p data-adresse></p>
       <p><a href="#contact">Nous écrire</a></p>
-      <p><a href="https://www.helloasso.com/associations/nouvel-espoir-mantes/formulaires/1" target="_blank" rel="noopener">Faire un don avec HelloAsso (nouvel onglet)</a></p>
-      <p><a href="https://www.facebook.com/profile.php?id=100070371966704" target="_blank" rel="noopener">Suivre sur Facebook (nouvel onglet)</a></p>
+      <p><a href="https://www.helloasso.com/associations/nouvel-espoir-mantes/formulaires/1" target="_blank" rel="noopener">Faire un don avec HelloAsso<span class="lu"> (nouvelle fenêtre)</span></a></p>
+      <p><a href="https://www.facebook.com/profile.php?id=100070371966704" target="_blank" rel="noopener">Suivre sur Facebook<span class="lu"> (nouvelle fenêtre)</span></a></p>
     </div>
   </div>
-  <p class="pied-bas">© 2026 Pôle Social Nouvel Espoir · <a href="#contenu" id="haut">Haut de page</a></p>
+  <div class="pied-bas">
+    <p>© 2026 Pôle Social Nouvel Espoir · <a href="#contenu" id="haut">Haut de page</a></p>
+    <nav class="pied-legal" aria-label="Informations légales">
+      <a href="#mentions">Mentions légales</a><a href="#confidentialite">Confidentialité</a><a href="#cookies">Cookies</a>
+      <button type="button" aria-haspopup="dialog" data-cookies>Gérer mes cookies</button>
+    </nav>
+  </div>
 </footer>
-<script src="app.js"></script>
+<dialog id="gestion-cookies" aria-labelledby="t-gestion">
+  <h2 id="t-gestion">Gérer mes cookies</h2>
+  <p>Ce site ne dépose lui-même aucun cookie. Le fil Facebook (Meta), qui peut en déposer, n'est chargé que si vous cliquez sur « Afficher le fil Facebook » dans la page Actualités.</p>
+  <p>Aucun choix n'est à enregistrer pour le moment. Pour retirer le fil Facebook affiché, rechargez la page.</p>
+  <form method="dialog"><button class="bouton">Fermer</button></form>
+</dialog>
+<script src="app.js?v=6"></script>
 <script src="essai.js"></script>
 </body>
 </html>

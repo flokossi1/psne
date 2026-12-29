@@ -136,3 +136,11 @@ main:has(.page.active > :is(.soutien, .fin):last-child) { padding-bottom: 0; }
   .js #bouton-menu { padding-inline: .7rem; }
 }
 .titre + * { margin-top: 2.5rem; }
+/* Bas de page : copyright à gauche, liens légaux à droite. */
+.pied-bas { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 2rem; }
+.pied-bas p { margin: 0; }
+.pied-legal { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.pied-legal a, .pied-legal button { padding: .25rem 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+#gestion-cookies { max-width: 32rem; border: 0; border-radius: 1rem; padding: 1.5rem; }
+#gestion-cookies::backdrop { background: rgba(0,0,0,.5); }
+#gestion-cookies h2 { margin-top: 0; }

@@ -66,3 +66,5 @@ document.querySelectorAll('[data-facebook]').forEach((b) => b.addEventListener('
   fil.allowFullscreen = true;
   bloc.replaceChildren(fil);
 }));
+
+document.querySelector('[data-cookies]').addEventListener('click', () => document.getElementById('gestion-cookies').showModal());
