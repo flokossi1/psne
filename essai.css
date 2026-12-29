@@ -118,3 +118,4 @@ footer a { color: #fff; }
   .don-entete { padding-inline: .8rem; }
   .js #bouton-menu { padding-inline: .7rem; }
 }
+.titre + * { margin-top: 2.5rem; }
