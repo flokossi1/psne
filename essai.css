@@ -69,6 +69,13 @@ body { background: #fff; }
 .mosaique .grande h3 a { color: #fff; }
 .mosaique .sable { background: var(--sable); }
 .suite { font-weight: 700; margin-bottom: 0; }
+/* Icônes et couleurs de texte des activités, d'après le visuel de référence. */
+.mosaique article:not(.grande) { padding-left: 4.75rem; color: #444B47; }
+.mosaique .ico { position: absolute; top: 1.4rem; left: 1.5rem; color: var(--principal); }
+.mosaique .grande .ico { color: #6BBE45; }
+.mosaique .grande > p:not(.suite) { color: #E1ECE6; }
+.mosaique .menthe .suite { color: var(--principal); }
+.mosaique .sable .ico, .mosaique .sable .suite { color: var(--brun); }
 .etiquette { display: inline-block; margin: 0; padding: 0 .6rem; border-radius: 1rem; background: #fff; color: var(--brun); font-size: .8125rem; }
 
 /* Actualités : un grand article et deux petits */
