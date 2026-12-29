@@ -176,3 +176,12 @@ article.post > img.wp-post-image { display: block; width: auto; max-width: min(1
 .partage { margin-top: 1.5rem; }
 .autres-actualites > p { margin: 1.5rem 0 0; }
 form fieldset { display: contents; }
+/* Bouton de don de l'en-tête, en haut à droite sur toutes les pages. */
+@media (min-width: 48.01rem) and (max-width: 74rem) {
+  .don-entete { order: 1; }
+  header nav { order: 2; width: 100%; justify-content: center; }
+}
+@media (max-width: 48rem) {
+  .js #bouton-menu { margin-left: auto; }
+  .js header nav { order: 1; }
+}
