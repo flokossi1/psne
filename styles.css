@@ -193,3 +193,19 @@ form fieldset { display: contents; }
 @media (prefers-reduced-motion: reduce) { .bouton { transition: none; } .bouton:is(:hover, :focus-visible):not(:disabled) { transform: none; } }
 /* Texte réservé aux lecteurs d'écran (à la place des signes + et ≈). */
 .lu { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Frise chronologique : tige centrale et feuilles alternées ; tige à gauche sur mobile. */
+.frise { list-style: none; position: relative; margin: 2.5rem 0 3rem; padding: 0; }
+.frise::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 2px); width: 4px; border-radius: 2px; background: linear-gradient(var(--principal), #6BBE45); }
+.frise li { position: relative; width: 50%; padding: 0 2.75rem 1.5rem 0; text-align: right; }
+.frise li:nth-child(even) { margin-left: 50%; padding: 0 0 1.5rem 2.75rem; text-align: left; }
+.frise li::after { content: ""; position: absolute; top: .45rem; right: 2px; width: 1.75rem; height: .9rem; border-radius: 100% 0; background: var(--principal); }
+.frise li:nth-child(even)::after { right: auto; left: 2px; background: #6BBE45; transform: scaleX(-1); }
+.frise .an { margin: 0; font: 700 1.75rem/1.2 "Montserrat PSNE", Montserrat, "Segoe UI", sans-serif; color: var(--principal); }
+.frise h3 { margin: .15rem 0; font-size: 1.05rem; color: var(--titre); }
+.frise h3 + p { margin: 0; font-size: 1rem; }
+.frise .demain .an { color: #7A3E14; }
+@media (max-width: 48rem) {
+  .frise::before { left: 0; }
+  .frise li, .frise li:nth-child(even) { width: auto; margin-left: 0; padding: 0 0 1.5rem 2.75rem; text-align: left; }
+  .frise li::after, .frise li:nth-child(even)::after { right: auto; left: 2px; transform: scaleX(-1); }
+}
