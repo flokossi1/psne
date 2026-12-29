@@ -98,7 +98,7 @@ footer a { color: #fff; }
 .pied-bas { border-top-color: rgba(255,255,255,.25); }
 .pousse { display: block; margin-bottom: 1rem; }
 .pied .pied-titre { font-size: 1.125rem; }
-.pied .pied-don { margin: .25rem 0 .9rem; }
+.pied .pied-don { margin-top: 1.25rem; }
 .pied nav { grid-template-columns: 1fr; }
 /* Espace avant le pied de page, sauf quand la page se termine par une bande qui doit le toucher. */
 main { padding-bottom: 3.5rem; }
