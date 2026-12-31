@@ -42,7 +42,8 @@ body { background: #fff; }
 .reperes div { text-align: left; padding: 0 1.25rem; border-left: 1px solid #d5e6dc; }
 .reperes div:first-child { border-left: 0; padding-left: 0; }
 .reperes dd { white-space: nowrap; }
-.reperes dd span[aria-hidden] { color: var(--accent); margin-right: .2rem; }
+.reperes dd { font-variant-numeric: tabular-nums; }
+.reperes dd span[aria-hidden]:not(.compteur) { color: var(--accent); margin-right: .2rem; }
 
 /* Mises en page alternées */
 .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0 3rem; align-items: end; margin-block: 1.5rem; }
